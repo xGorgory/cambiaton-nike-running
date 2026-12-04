@@ -63,8 +63,8 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
 </header>
 
 <style>
-.hero{padding-bottom:0}
-.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.hero{padding-bottom:clamp(40px,6vw,88px)}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end}
 .hero h1{font-size:clamp(64px,11vw,148px);line-height:.92;text-transform:uppercase}
 .hero h1 span{display:block}
 .hero h1 .l{color:var(--lime)}
@@ -83,7 +83,7 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
 .btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;background:var(--lime);color:#111;font-weight:700;text-decoration:none}
 .btn:hover{background:#e6ff6b}
 .btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
-.bill{margin:0 calc(-1 * max(5vw,16px));border-top:1px solid var(--line)}
+
 .bill img{width:100%;height:auto}
 @media(max-width:760px){.hero .top{grid-template-columns:1fr}}
 </style>
@@ -98,9 +98,6 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
       </div>
     </div>
   </div>
-  <figure class="bill" style="margin-bottom:0">
-    <img src="img/valla.webp" width="2000" height="583" alt="Valla de la campaña: Cada paso cuenta. Cuida hoy, corre mañana. Cambiatón Nike Running, entrega tus tenis usados.">
-  </figure>
 </section>
 
 <style>
@@ -231,7 +228,9 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
 .pz .frame:hover{transform:translateY(-6px) rotate(-.6deg)}
 .pz figcaption{margin-top:12px;font-size:15px}
 .pz figcaption b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:26px;line-height:1.1}
-.right{display:grid;gap:clamp(20px,3vw,32px)}
+.right{display:grid;gap:clamp(20px,3vw,32px);align-content:start}
+.pz .big{margin:0 0 clamp(28px,4vw,44px)}
+.pz .big .frame:hover{transform:none}
 .msg{background:#111;color:#fff;border-radius:14px;padding:clamp(20px,3vw,28px)}
 .msg h3{font-size:28px;color:var(--lime);margin-bottom:10px}
 .msg dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;font-size:15px}
@@ -243,16 +242,16 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
   <div class="wrap">
     <h2 class="rv">Las piezas de la campaña</h2>
     <p class="lead">Dos piezas con un mismo mensaje: una para medios impresos y otra para publicidad exterior.</p>
+    <figure class="rv big">
+      <div class="frame bill"><img src="img/valla.webp" width="2000" height="583" alt="Pieza para valla: Cada paso cuenta. Cuida hoy, corre mañana. Cambiatón Nike Running, entrega tus tenis usados." loading="lazy"></div>
+      <figcaption><b>Pieza para valla</b>Mensaje corto para leer en segundos, con el producto como protagonista.</figcaption>
+    </figure>
     <div class="rv pgrid">
       <figure>
         <div class="frame"><img src="img/impreso.webp" width="1200" height="1569" alt="Pieza impresa: Cada paso cuenta. Sabemos que a veces tus acciones se sienten pequeñas, pero cada tenis que entregas se reutiliza o se recicla. Cuida hoy, corre mañana." loading="lazy"></div>
         <figcaption><b>Pieza para impresos</b>Formato de página de revista. Explica la acción y cierra con el eslogan.</figcaption>
       </figure>
       <div class="right">
-        <figure>
-          <div class="frame"><img src="img/valla.webp" width="2000" height="583" alt="Pieza para valla: Cada paso cuenta. Cuida hoy, corre mañana." loading="lazy"></div>
-          <figcaption><b>Pieza para valla</b>Mensaje corto para leer en segundos, con el producto como protagonista.</figcaption>
-        </figure>
         <div class="msg">
           <h3>Estrategia creativa</h3>
           <dl>

@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="author" content="Santiago Restrepo Vélez">
+<meta name="robots" content="noindex">
+<title>Cambiatón Nike Running</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* VOICE occasion: a campaign microsite, loud and athletic, like the print piece come alive
+   IDEA the Cambiatón poster: black asphalt ground, lime race-bib accents, condensed headline type
+   PICTURE the campaign billboard full-bleed under the headline; the print ad in the pieces section
+   COLOUR fixed campaign palette: ink black #111, lime #D7FF2F, white; lime bands carry the page to the end
+   TYPE Barlow Condensed 800 for headlines (as in the pieces) + Inter for text
+   LAYOUT laptop: headline across the top, billboard beneath; bands below; phone: stacked, billboard inside first screen */
+:root{color-scheme:dark;--bg:#111;--ink:#fff;--soft:#b9b9b9;--lime:#d7ff2f;--line:#2a2a2a;--card:#191919}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-weight:800;line-height:1.02;letter-spacing:-.01em;margin:0;text-wrap:balance}
+.band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lime{background:var(--lime);color:#111}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+
+<style>
+.note{background:#000;color:var(--soft);font-size:13px;text-align:center;padding:8px 16px}
+.nav{position:sticky;top:0;z-index:5;background:rgba(17,17,17,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:12px max(5vw,16px);flex-wrap:wrap}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;text-decoration:none;font-size:15px}
+.dot{width:10px;height:10px;border-radius:50%;background:var(--lime);flex:none}
+.links{display:flex;gap:6px;flex-wrap:wrap}
+.links a{text-decoration:none;font-size:14px;color:var(--soft);padding:10px 12px;border-radius:999px;min-height:44px;display:inline-flex;align-items:center}
+.links a:hover,.links a:focus-visible{color:var(--ink);background:#1f1f1f;outline:none}
+.links a.cta{color:#111;background:var(--lime);font-weight:600}
+.links a.cta:hover{background:#e6ff6b;color:#111}
+@media(max-width:600px){.links a:not(.cta){display:none}}
+</style>
+<div class="note">Propuesta académica de AKS Creative Studio para el módulo Publicidad I (Politécnico Grancolombiano). No es una campaña oficial de Nike.</div>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><span class="dot"></span>Nike Running · Cambiatón</a>
+    <nav class="links" aria-label="Secciones">
+      <a href="#insight">Insight</a>
+      <a href="#como-funciona">Cómo funciona</a>
+      <a href="#piezas">Piezas</a>
+      <a href="#agencia">La agencia</a>
+      <a class="cta" href="#participa">Participa</a>
+    </nav>
+  </div>
+</header>
+
+<style>
+.hero{padding-bottom:0}
+.hero .top{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:clamp(24px,4vw,56px);align-items:end;margin-bottom:clamp(28px,4vw,48px)}
+.hero h1{font-size:clamp(64px,11vw,148px);line-height:.92;text-transform:uppercase}
+.hero h1 span{display:block}
+.hero h1 .l{color:var(--lime)}
+.hero .side p{font-size:17px;color:var(--soft);margin:0 0 20px;max-width:34em}
+.hero .side strong{color:var(--ink)}
+.tag{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(28px,3.4vw,40px);text-transform:uppercase;line-height:1;margin:0 0 16px}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:12px 22px;border-radius:999px;background:var(--lime);color:#111;font-weight:700;text-decoration:none}
+.btn:hover{background:#e6ff6b}
+.btn:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.bill{margin:0 calc(-1 * max(5vw,16px));border-top:1px solid var(--line)}
+.bill img{width:100%;height:auto}
+@media(max-width:760px){.hero .top{grid-template-columns:1fr}}
+</style>
+<section class="band hero" id="inicio">
+  <div class="wrap">
+    <div class="top">
+      <h1><span>Cada paso</span><span class="l">cuenta.</span></h1>
+      <div class="side">
+        <p class="tag">Cuida hoy, corre mañana.</p>
+        <p>Correr ya es una forma de cuidarte. Con el <strong>Cambiatón Nike Running</strong>, tus tenis usados también cuidan el lugar donde entrenas: los entregas, les damos otra vida y tú obtienes un beneficio para tu próximo par.</p>
+        <a class="btn" href="#como-funciona">Cómo participar →</a>
+      </div>
+    </div>
+  </div>
+  <figure class="bill" style="margin-bottom:0">
+    <img src="img/valla.webp" width="2000" height="583" alt="Valla de la campaña: Cada paso cuenta. Cuida hoy, corre mañana. Cambiatón Nike Running, entrega tus tenis usados.">
+  </figure>
+</section>
+
+<style>
+.ins{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,5vw,72px);align-items:start}
+.ins .k{font-weight:700;font-size:15px;margin:0 0 10px}
+.ins h2{font-size:clamp(34px,4.6vw,56px)}
+.ins blockquote{margin:0;font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:clamp(30px,4vw,48px);line-height:1.08}
+.ins blockquote::before{content:"“";display:block;font-size:1.6em;line-height:.6;height:.45em}
+.ins p{font-size:17px;max-width:38em;margin:18px 0 0}
+@media(max-width:760px){.ins{grid-template-columns:1fr}}
+</style>
+<section class="band lime" id="insight">
+  <div class="wrap ins">
+    <div>
+      <p class="k">El insight del corredor</p>
+      <h2>Quiere cuidar el planeta. Necesita una forma simple de hacerlo.</h2>
+    </div>
+    <div>
+      <blockquote>Quiero aportar al cuidado del planeta, pero necesito acciones sencillas y reales que me permitan generar un cambio desde mi estilo de vida.</blockquote>
+      <p>El corredor aficionado no quiere cambiar su rutina; quiere que lo que ya hace cuente. La campaña le da una acción concreta, accesible y alineada con lo que le gusta: correr mientras cuida el entorno donde entrena.</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.data h2{font-size:clamp(34px,4.6vw,56px);margin-bottom:12px}
+.data .lead{color:var(--soft);font-size:17px;max-width:46em;margin:0 0 clamp(28px,4vw,44px)}
+.dgrid{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:20px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,32px)}
+.panel h3{font-size:26px;margin-bottom:6px}
+.panel .sub{color:var(--soft);font-size:14px;margin:0 0 22px}
+.bar{margin-bottom:20px}
+.bar .lab{display:flex;justify-content:space-between;gap:12px;font-size:15px;margin-bottom:8px}
+.bar .lab b{font-family:"Barlow Condensed",sans-serif;font-size:30px;line-height:1;white-space:nowrap;flex:none}
+.track{height:22px;border-radius:999px;background:#262626;overflow:hidden}
+.fill{height:100%;border-radius:999px;background:var(--lime);width:0;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.fill.dim{background:#6b6b6b}
+.gap{border-top:1px dashed #3a3a3a;padding-top:14px;font-size:15px;color:var(--soft)}
+.gap b{color:var(--lime)}
+.figs{display:grid;gap:20px}
+.fg .n{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(52px,6vw,72px);line-height:.95;color:var(--lime);white-space:nowrap}
+.fg p{margin:6px 0 0;font-size:15px;color:var(--soft)}
+.src{font-size:13px;color:#8a8a8a;margin-top:18px}
+@media(max-width:760px){.dgrid{grid-template-columns:1fr}}
+</style>
+<section class="band data" id="datos">
+  <div class="wrap">
+    <h2>Hay una brecha entre lo que el corredor valora y lo que compra.</h2>
+    <p class="lead">Correr crece en Colombia y a la gente le importa el ambiente, pero casi nadie lo tiene en cuenta cuando elige unos tenis. Ese es el espacio que la campaña quiere cerrar.</p>
+    <div class="dgrid">
+      <div class="panel">
+        <h3>Valoran el ambiente, pero no lo usan para decidir</h3>
+        <p class="sub">Consumidores colombianos (GfK, citado por La República, 2025)</p>
+        <div class="bar"><div class="lab"><span>Considera muy importante que un producto sea respetuoso con el ambiente</span><b>57,6 %</b></div><div class="track"><div class="fill" data-w="57.6"></div></div></div>
+        <div class="bar"><div class="lab"><span>Tiene en cuenta la protección ambiental al comprar</span><b>21,4 %</b></div><div class="track"><div class="fill dim" data-w="21.4"></div></div></div>
+        <p class="gap">Una diferencia de <b>36 puntos</b> entre intención y acción.</p>
+      </div>
+      <div class="panel figs">
+        <div class="fg"><div class="n">3,4 M</div><p>personas corren de forma regular en Colombia (Semana, 2026).</p></div>
+        <div class="fg"><div class="n">266</div><p>carreras programadas en 2026 en más de 70 municipios (Semana, 2026).</p></div>
+        <div class="fg"><div class="n">20 %</div><p>de contenido reciclado como mínimo en los tenis Nike con la etiqueta “Materiales sustentables” (Nike, s. f.).</p></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.how{border-top:1px solid var(--line)}
+.how h2{font-size:clamp(34px,4.6vw,56px);margin-bottom:12px}
+.how .lead{color:var(--soft);font-size:17px;max-width:46em;margin:0 0 clamp(28px,4vw,44px)}
+.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;padding:0;margin:0}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,28px);display:flex;flex-direction:column;gap:14px}
+.ico{width:72px;height:72px;border-radius:18px;background:var(--lime);display:grid;place-items:center}
+.ico svg{width:44px;height:44px}
+.step h3{font-size:30px}
+.step p{margin:0;color:var(--soft);font-size:15px}
+.rw{margin-top:20px;border:1px solid var(--lime);border-radius:18px;padding:clamp(18px,3vw,26px);display:grid;grid-template-columns:auto minmax(0,1fr);gap:18px;align-items:center}
+.rw b{font-family:"Barlow Condensed",sans-serif;font-size:28px;color:var(--lime);white-space:nowrap}
+.rw p{margin:0;font-size:15px}
+@media(max-width:860px){.steps{grid-template-columns:1fr}.step{flex-direction:row;align-items:flex-start}.ico{flex:none}}
+@media(max-width:560px){.rw{grid-template-columns:1fr}}
+</style>
+<section class="band how" id="como-funciona">
+  <div class="wrap">
+    <h2>Cómo funciona el Cambiatón</h2>
+    <p class="lead">Una acción en tres pasos, pensada para que el corredor participe sin cambiar su rutina.</p>
+    <ol class="steps">
+      <li class="step">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 32c0-3 1-6 3-8l5-6c1-1 3-1 4 0l3 4c2 2 5 3 8 3h6c4 0 7 3 7 7v1H6z"/><path d="M6 33h36v4H6z"/><path d="M22 23l3-3M26 25l3-3"/></svg></div>
+        <div><h3>Entrega tus tenis</h3><p>Lleva tus tenis usados a los puntos de recolección en las carreras con más participantes, como la Media Maratón de Bogotá, y en las tiendas Nike.</p></div>
+      </li>
+      <li class="step">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M18 9l-6 10h12"/><path d="M12 19l-5 9c-1 2 0 5 3 5h8"/><path d="M30 9h-6l-3 5"/><path d="M33 13l6 10-6 1"/><path d="M39 23l2 5c1 2-1 5-3 5H27"/><path d="M27 33l4-5M27 33l4 5"/></svg></div>
+        <div><h3>Les damos otra vida</h3><p>Los tenis se clasifican: los que todavía sirven se reutilizan y los demás se reciclan para aprovechar sus materiales.</p></div>
+      </li>
+      <li class="step">
+        <div class="ico" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 14h36v7a4 4 0 0 0 0 8v7H6v-7a4 4 0 0 0 0-8z"/><path d="M19 30l10-12"/><circle cx="19" cy="19" r="2"/><circle cx="29" cy="29" r="2"/></svg></div>
+        <div><h3>Recibe tu beneficio</h3><p>A cambio obtienes un bono de descuento para comprar un modelo con la etiqueta “Materiales sustentables”.</p></div>
+      </li>
+    </ol>
+    <div class="rw">
+      <b>Reason why</b>
+      <p>Los tenis Nike con la etiqueta “Materiales sustentables” tienen al menos 20 % de contenido reciclado por peso; Nike opera con 100 % de electricidad renovable y redujo 47 % las emisiones de fabricación y transporte entre 2020 y 2025 (Nike, s. f.).</p>
+    </div>
+  </div>
+</section>
+
+<style>
+.pz h2{font-size:clamp(34px,4.6vw,56px);margin-bottom:12px}
+.pz .lead{color:#222;font-size:17px;max-width:46em;margin:0 0 clamp(28px,4vw,44px)}
+.pgrid{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(20px,3vw,36px);align-items:start}
+.pz figure{margin:0}
+.pz .frame{background:#111;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px -18px rgba(0,0,0,.45)}
+.pz figcaption{margin-top:12px;font-size:15px}
+.pz figcaption b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:26px;line-height:1.1}
+.right{display:grid;gap:clamp(20px,3vw,32px)}
+.msg{background:#111;color:#fff;border-radius:14px;padding:clamp(20px,3vw,28px)}
+.msg h3{font-size:28px;color:var(--lime);margin-bottom:10px}
+.msg dl{margin:0;display:grid;grid-template-columns:auto minmax(0,1fr);gap:10px 18px;font-size:15px}
+.msg dt{font-weight:700;white-space:nowrap}
+.msg dd{margin:0;color:#cfcfcf}
+@media(max-width:760px){.pgrid{grid-template-columns:1fr}.msg dl{grid-template-columns:1fr;gap:2px}.msg dd{margin-bottom:10px}}
+</style>
+<section class="band lime pz" id="piezas">
+  <div class="wrap">
+    <h2>Las piezas de la campaña</h2>
+    <p class="lead">Dos piezas con un mismo mensaje: una para medios impresos y otra para publicidad exterior.</p>
+    <div class="pgrid">
+      <figure>
+        <div class="frame"><img src="img/impreso.webp" width="1200" height="1569" alt="Pieza impresa: Cada paso cuenta. Sabemos que a veces tus acciones se sienten pequeñas, pero cada tenis que entregas se reutiliza o se recicla. Cuida hoy, corre mañana." loading="lazy"></div>
+        <figcaption><b>Pieza para impresos</b>Formato de página de revista. Explica la acción y cierra con el eslogan.</figcaption>
+      </figure>
+      <div class="right">
+        <figure>
+          <div class="frame"><img src="img/valla.webp" width="2000" height="583" alt="Pieza para valla: Cada paso cuenta. Cuida hoy, corre mañana." loading="lazy"></div>
+          <figcaption><b>Pieza para valla</b>Mensaje corto para leer en segundos, con el producto como protagonista.</figcaption>
+        </figure>
+        <div class="msg">
+          <h3>Estrategia creativa</h3>
+          <dl>
+            <dt>Concepto</dt><dd>Cada paso cuenta.</dd>
+            <dt>Eslogan</dt><dd>Cada paso cuenta, cuida hoy, corre mañana.</dd>
+            <dt>Promesa</dt><dd>Productos de alto rendimiento que contribuyen al cuidado del ambiente gracias a materiales sostenibles y procesos responsables.</dd>
+            <dt>Objetivo</dt><dd>Dar a conocer entre los corredores aficionados colombianos los tenis Nike Running hechos con materiales sostenibles e invitarlos a participar en el Cambiatón.</dd>
+          </dl>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.ag{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(24px,5vw,64px);align-items:start}
+.ag .logo{background:#fff;border-radius:18px;padding:clamp(16px,3vw,28px)}
+.ag h2{font-size:clamp(34px,4.6vw,56px);margin-bottom:14px}
+.ag p{color:var(--soft);font-size:17px;margin:0 0 14px;max-width:40em}
+.ag p strong{color:var(--ink)}
+.team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px;list-style:none;padding:0}
+.team li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.av{width:48px;height:48px;border-radius:50%;background:var(--lime);color:#111;display:grid;place-items:center;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:22px;margin-bottom:12px}
+.team b{display:block;font-size:16px}
+.team span{display:block;font-size:14px;color:var(--lime);margin:2px 0 8px}
+.team small{display:block;font-size:13px;color:var(--soft);line-height:1.5}
+@media(max-width:900px){.ag{grid-template-columns:1fr}.ag .logo{max-width:420px}}
+@media(max-width:600px){.team{grid-template-columns:1fr}}
+</style>
+<section class="band" id="agencia" style="border-top:1px solid var(--line)">
+  <div class="wrap ag">
+    <div class="logo"><img src="img/aks.webp" width="700" height="467" alt="Logo de AKS Creative Studio"></div>
+    <div>
+      <h2>Una campaña de AKS Creative Studio</h2>
+      <p><strong>Creemos que las grandes campañas nacen cuando la creatividad encuentra un propósito.</strong> Somos una agencia de servicios plenos (360°) que combina investigación, análisis del consumidor y creatividad para construir marcas relevantes y campañas que inspiren cambios positivos.</p>
+      <p>Trabajamos con dirección compartida entre los socios fundadores y tres áreas: planeación e investigación, creatividad, y cuentas y medios.</p>
+      <ul class="team">
+        <li><div class="av">K</div><b>Katheryn García</b><span>Strategic planner</span><small>Planeación e investigación: mercado, insights, brief y estrategia.</small></li>
+        <li><div class="av">A</div><b>Angélica Ramírez</b><span>Directora creativa</span><small>Departamento creativo: concepto, eslogan, dirección de arte e identidad visual.</small></li>
+        <li><div class="av">S</div><b>Santiago Restrepo</b><span>Ejecutivo de cuentas y medios</span><small>Cuentas y medios: relación con el cliente, coordinación y plan de medios. Diseñó y desarrolló esta página web.</small></li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<style>
+.close{text-align:left}
+.close .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:end}
+.close h2{font-size:clamp(52px,8vw,104px);text-transform:uppercase;line-height:.92}
+.close p{font-size:17px;margin:0 0 18px}
+.close .btn{background:#111;color:var(--lime)}
+.close .btn:hover{background:#000}
+.close .btn:focus-visible{outline-color:#111}
+@media(max-width:760px){.close .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band lime close" id="participa">
+  <div class="wrap">
+    <h2>Cuida hoy,<br>corre mañana.</h2>
+    <div>
+      <p>Busca el punto de recolección del Cambiatón en la próxima carrera o en la tienda Nike más cercana y lleva los tenis que ya cumplieron su ciclo.</p>
+      <a class="btn" href="#como-funciona">Ver los tres pasos →</a>
+    </div>
+  </div>
+</section>
+
+<style>
+.foot{font-size:14px;color:var(--soft)}
+.foot .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.3fr);gap:32px}
+.foot h3{font-size:22px;color:var(--ink);margin-bottom:8px}
+.foot p{margin:0 0 8px}
+.foot ul{margin:0;padding-left:18px}
+.foot li{margin-bottom:6px;overflow-wrap:anywhere}
+.foot a{color:var(--lime)}
+.credit{margin-top:16px!important;padding-top:14px;border-top:1px solid var(--line)}
+.credit b{color:var(--lime)}
+@media(max-width:760px){.foot .wrap{grid-template-columns:1fr}}
+</style>
+<footer class="band foot">
+  <div class="wrap">
+    <div>
+      <h3>AKS Creative Studio</h3>
+      <p>Entrega final · Construcción de una agencia de publicidad</p>
+      <p>Publicidad I · Politécnico Grancolombiano · Tutor: Ricardo Yezid Cárdenas Cabezas</p>
+      <p>Angélica María Ramírez Morales, Katheryn Paola García Lozano y Santiago Restrepo Vélez · Medellín, diciembre de 2026</p>
+      <p>Proyecto académico. Nike y Nike Running son marcas de Nike, Inc.; esta campaña es una propuesta del grupo y no una acción oficial de la marca.</p>
+      <p class="credit">Página web diseñada y desarrollada por <b>Santiago Restrepo Vélez</b>.</p>
+    </div>
+    <div>
+      <h3>Fuentes</h3>
+      <ul>
+        <li>GfK, citado por La República (2025, 18 de febrero). <a href="https://www.larepublica.co/consumo/mas-de-50-de-los-colombianos-cree-importante-que-los-productos-sean-ecoamigables-4064241">Más de 50 % de los colombianos cree importante que los productos sean ecoamigables</a>.</li>
+        <li>Semana (2026, 24 de octubre). <a href="https://www.semana.com/nacion/articulo/el-boom-del-running-en-colombia-toma-cada-vez-mas-fuerza-asi-esta-el-panorama/202654/">El boom del running en Colombia toma cada vez más fuerza</a>.</li>
+        <li>Nike (s. f.). <a href="https://about.nike.com/es-419/mission/focus-areas/sustainability">Sostenibilidad</a> y <a href="https://www.nike.com/xl/sustentabilidad">Move to Zero</a>.</li>
+        <li>Arias Salazar, J. A. (s. f.). El Insight y Encontrar un Insight [Lecturas fundamentales, Escenarios 7 y 8]. Politécnico Grancolombiano.</li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script>
+{
+  const bars = document.querySelectorAll('.fill');
+  const show = () => bars.forEach(b => { b.style.width = b.dataset.w + '%'; });
+  requestAnimationFrame(() => requestAnimationFrame(show));
+}
+</script>
+</body>
+</html>

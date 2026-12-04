@@ -26,6 +26,10 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
 .band{padding-block:clamp(40px,6vw,88px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
 .wrap{max-width:1240px;margin:0 auto}
 .lime{background:var(--lime);color:#111}
+@keyframes up{from{opacity:0;transform:translateY(40px)}to{opacity:1;transform:none}}
+@keyframes fade{from{opacity:0}to{opacity:1}}
+@keyframes rise{from{opacity:.001;transform:translateY(46px) scale(.98)}to{opacity:1;transform:none}}
+@supports (animation-timeline:view()){.rv{animation:rise linear both;animation-timeline:view();animation-range:entry 0% cover 28%}}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
@@ -64,6 +68,15 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
 .hero h1{font-size:clamp(64px,11vw,148px);line-height:.92;text-transform:uppercase}
 .hero h1 span{display:block}
 .hero h1 .l{color:var(--lime)}
+.hero h1 span{animation:up .9s cubic-bezier(.2,.8,.2,1) both}
+.hero h1 span.l{animation-delay:.18s}
+.hero .side{animation:fade 1s .45s both}
+.btn span{display:inline-block;transition:transform .25s}
+.btn:hover span{transform:translateX(5px)}
+.bill{overflow:hidden}
+.bill img{transform-origin:70% 50%}
+@supports (animation-timeline:scroll()){.bill img{animation:zoom linear both;animation-timeline:view();animation-range:exit 0% exit 100%}}
+@keyframes zoom{to{transform:scale(1.12)}}
 .hero .side p{font-size:17px;color:var(--soft);margin:0 0 20px;max-width:34em}
 .hero .side strong{color:var(--ink)}
 .tag{font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(28px,3.4vw,40px);text-transform:uppercase;line-height:1;margin:0 0 16px}
@@ -81,7 +94,7 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
       <div class="side">
         <p class="tag">Cuida hoy, corre mañana.</p>
         <p>Correr ya es una forma de cuidarte. Con el <strong>Cambiatón Nike Running</strong>, tus tenis usados también cuidan el lugar donde entrenas: los entregas, les damos otra vida y tú obtienes un beneficio para tu próximo par.</p>
-        <a class="btn" href="#como-funciona">Cómo participar →</a>
+        <a class="btn" href="#como-funciona">Cómo participar <span>→</span></a>
       </div>
     </div>
   </div>
@@ -89,6 +102,17 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
     <img src="img/valla.webp" width="2000" height="583" alt="Valla de la campaña: Cada paso cuenta. Cuida hoy, corre mañana. Cambiatón Nike Running, entrega tus tenis usados.">
   </figure>
 </section>
+
+<style>
+.mq{background:#000;color:var(--lime);border-block:1px solid var(--line);overflow:hidden;white-space:nowrap}
+.mq div{display:inline-flex;gap:48px;padding:14px 0;animation:slide 28s linear infinite;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:clamp(22px,3vw,32px);text-transform:uppercase}
+.mq b{color:#fff;font-weight:800}
+@keyframes slide{to{transform:translateX(-50%)}}
+</style>
+<div class="mq" aria-hidden="true"><div>
+<span>Cada paso cuenta</span><b>·</b><span>Cuida hoy, corre mañana</span><b>·</b><span>Cambiatón Nike Running</span><b>·</b><span>Entrega tus tenis usados</span><b>·</b>
+<span>Cada paso cuenta</span><b>·</b><span>Cuida hoy, corre mañana</span><b>·</b><span>Cambiatón Nike Running</span><b>·</b><span>Entrega tus tenis usados</span><b>·</b>
+</div></div>
 
 <style>
 .ins{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:clamp(24px,5vw,72px);align-items:start}
@@ -100,7 +124,7 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
 @media(max-width:760px){.ins{grid-template-columns:1fr}}
 </style>
 <section class="band lime" id="insight">
-  <div class="wrap ins">
+  <div class="rv wrap ins">
     <div>
       <p class="k">El insight del corredor</p>
       <h2>Quiere cuidar el planeta. Necesita una forma simple de hacerlo.</h2>
@@ -135,9 +159,9 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
 </style>
 <section class="band data" id="datos">
   <div class="wrap">
-    <h2>Hay una brecha entre lo que el corredor valora y lo que compra.</h2>
+    <h2 class="rv">Hay una brecha entre lo que el corredor valora y lo que compra.</h2>
     <p class="lead">Correr crece en Colombia y a la gente le importa el ambiente, pero casi nadie lo tiene en cuenta cuando elige unos tenis. Ese es el espacio que la campaña quiere cerrar.</p>
-    <div class="dgrid">
+    <div class="rv dgrid">
       <div class="panel">
         <h3>Valoran el ambiente, pero no lo usan para decidir</h3>
         <p class="sub">Consumidores colombianos (GfK, citado por La República, 2025)</p>
@@ -159,7 +183,10 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
 .how h2{font-size:clamp(34px,4.6vw,56px);margin-bottom:12px}
 .how .lead{color:var(--soft);font-size:17px;max-width:46em;margin:0 0 clamp(28px,4vw,44px)}
 .steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;list-style:none;padding:0;margin:0}
-.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,28px);display:flex;flex-direction:column;gap:14px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:clamp(20px,3vw,28px);display:flex;flex-direction:column;gap:14px;transition:transform .3s,border-color .3s}
+.step:hover{transform:translateY(-6px);border-color:var(--lime)}
+.step:hover .ico svg{animation:wig .6s}
+@keyframes wig{25%{transform:rotate(-10deg)}75%{transform:rotate(10deg)}}
 .ico{width:72px;height:72px;border-radius:18px;background:var(--lime);display:grid;place-items:center}
 .ico svg{width:44px;height:44px}
 .step h3{font-size:30px}
@@ -172,9 +199,9 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
 </style>
 <section class="band how" id="como-funciona">
   <div class="wrap">
-    <h2>Cómo funciona el Cambiatón</h2>
+    <h2 class="rv">Cómo funciona el Cambiatón</h2>
     <p class="lead">Una acción en tres pasos, pensada para que el corredor participe sin cambiar su rutina.</p>
-    <ol class="steps">
+    <ol class="rv steps">
       <li class="step">
         <div class="ico" aria-hidden="true"><svg viewBox="0 0 48 48" fill="none" stroke="#111" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 32c0-3 1-6 3-8l5-6c1-1 3-1 4 0l3 4c2 2 5 3 8 3h6c4 0 7 3 7 7v1H6z"/><path d="M6 33h36v4H6z"/><path d="M22 23l3-3M26 25l3-3"/></svg></div>
         <div><h3>Entrega tus tenis</h3><p>Lleva tus tenis usados a los puntos de recolección en las carreras con más participantes, como la Media Maratón de Bogotá, y en las tiendas Nike.</p></div>
@@ -188,7 +215,7 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
         <div><h3>Recibe tu beneficio</h3><p>A cambio obtienes un bono de descuento para comprar un modelo con la etiqueta “Materiales sustentables”.</p></div>
       </li>
     </ol>
-    <div class="rw">
+    <div class="rv rw">
       <b>Reason why</b>
       <p>Los tenis Nike con la etiqueta “Materiales sustentables” tienen al menos 20 % de contenido reciclado por peso; Nike opera con 100 % de electricidad renovable y redujo 47 % las emisiones de fabricación y transporte entre 2020 y 2025 (Nike, s. f.).</p>
     </div>
@@ -200,7 +227,8 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
 .pz .lead{color:#222;font-size:17px;max-width:46em;margin:0 0 clamp(28px,4vw,44px)}
 .pgrid{display:grid;grid-template-columns:minmax(0,.75fr) minmax(0,1.25fr);gap:clamp(20px,3vw,36px);align-items:start}
 .pz figure{margin:0}
-.pz .frame{background:#111;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px -18px rgba(0,0,0,.45)}
+.pz .frame{background:#111;border-radius:14px;overflow:hidden;box-shadow:0 18px 40px -18px rgba(0,0,0,.45);transition:transform .4s}
+.pz .frame:hover{transform:translateY(-6px) rotate(-.6deg)}
 .pz figcaption{margin-top:12px;font-size:15px}
 .pz figcaption b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:26px;line-height:1.1}
 .right{display:grid;gap:clamp(20px,3vw,32px)}
@@ -213,9 +241,9 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
 </style>
 <section class="band lime pz" id="piezas">
   <div class="wrap">
-    <h2>Las piezas de la campaña</h2>
+    <h2 class="rv">Las piezas de la campaña</h2>
     <p class="lead">Dos piezas con un mismo mensaje: una para medios impresos y otra para publicidad exterior.</p>
-    <div class="pgrid">
+    <div class="rv pgrid">
       <figure>
         <div class="frame"><img src="img/impreso.webp" width="1200" height="1569" alt="Pieza impresa: Cada paso cuenta. Sabemos que a veces tus acciones se sienten pequeñas, pero cada tenis que entregas se reutiliza o se recicla. Cuida hoy, corre mañana." loading="lazy"></div>
         <figcaption><b>Pieza para impresos</b>Formato de página de revista. Explica la acción y cierra con el eslogan.</figcaption>
@@ -246,7 +274,8 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
 .ag p{color:var(--soft);font-size:17px;margin:0 0 14px;max-width:40em}
 .ag p strong{color:var(--ink)}
 .team{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:24px;list-style:none;padding:0}
-.team li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px}
+.team li{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:18px;transition:transform .3s,border-color .3s}
+.team li:hover{transform:translateY(-5px);border-color:var(--lime)}
 .av{width:48px;height:48px;border-radius:50%;background:var(--lime);color:#111;display:grid;place-items:center;font-family:"Barlow Condensed",sans-serif;font-weight:800;font-size:22px;margin-bottom:12px}
 .team b{display:block;font-size:16px}
 .team span{display:block;font-size:14px;color:var(--lime);margin:2px 0 8px}
@@ -258,10 +287,10 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
   <div class="wrap ag">
     <div class="logo"><img src="img/aks.webp" width="700" height="467" alt="Logo de AKS Creative Studio"></div>
     <div>
-      <h2>Una campaña de AKS Creative Studio</h2>
+      <h2 class="rv">Una campaña de AKS Creative Studio</h2>
       <p><strong>Creemos que las grandes campañas nacen cuando la creatividad encuentra un propósito.</strong> Somos una agencia de servicios plenos (360°) que combina investigación, análisis del consumidor y creatividad para construir marcas relevantes y campañas que inspiren cambios positivos.</p>
       <p>Trabajamos con dirección compartida entre los socios fundadores y tres áreas: planeación e investigación, creatividad, y cuentas y medios.</p>
-      <ul class="team">
+      <ul class="rv team">
         <li><div class="av">K</div><b>Katheryn García</b><span>Strategic planner</span><small>Planeación e investigación: mercado, insights, brief y estrategia.</small></li>
         <li><div class="av">A</div><b>Angélica Ramírez</b><span>Directora creativa</span><small>Departamento creativo: concepto, eslogan, dirección de arte e identidad visual.</small></li>
         <li><div class="av">S</div><b>Santiago Restrepo</b><span>Ejecutivo de cuentas y medios</span><small>Cuentas y medios: relación con el cliente, coordinación y plan de medios. Diseñó y desarrolló esta página web.</small></li>
@@ -275,17 +304,24 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
 .close .wrap{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:24px;align-items:end}
 .close h2{font-size:clamp(52px,8vw,104px);text-transform:uppercase;line-height:.92}
 .close p{font-size:17px;margin:0 0 18px}
+.close{position:relative;overflow:hidden}
+.close .wrap{position:relative;z-index:1}
+.steps-trail{position:absolute;inset:auto 0 18px 0;height:60px;pointer-events:none}
+.steps-trail svg{width:100%;height:100%}
+.fp{opacity:0;animation:print 4.8s infinite}
+@keyframes print{0%{opacity:0}8%{opacity:.22}70%{opacity:.22}85%,100%{opacity:0}}
 .close .btn{background:#111;color:var(--lime)}
 .close .btn:hover{background:#000}
 .close .btn:focus-visible{outline-color:#111}
 @media(max-width:760px){.close .wrap{grid-template-columns:1fr}}
 </style>
 <section class="band lime close" id="participa">
+  <div class="steps-trail" aria-hidden="true"><svg id="trail" preserveAspectRatio="none"></svg></div>
   <div class="wrap">
     <h2>Cuida hoy,<br>corre mañana.</h2>
     <div>
       <p>Busca el punto de recolección del Cambiatón en la próxima carrera o en la tienda Nike más cercana y lleva los tenis que ya cumplieron su ciclo.</p>
-      <a class="btn" href="#como-funciona">Ver los tres pasos →</a>
+      <a class="btn" href="#como-funciona">Ver los tres pasos <span>→</span></a>
     </div>
   </div>
 </section>
@@ -329,6 +365,31 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
   const bars = document.querySelectorAll('.fill');
   const show = () => bars.forEach(b => { b.style.width = b.dataset.w + '%'; });
   requestAnimationFrame(() => requestAnimationFrame(show));
+  const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const nums = [...document.querySelectorAll('.fg .n')];
+  const count = el => {
+    const final = el.textContent, m = final.match(/[\d,]+/); if (!m) return;
+    const target = parseFloat(m[0].replace(',', '.')), dec = m[0].includes(',') ? 1 : 0, t0 = performance.now();
+    const tick = t => { const k = Math.min(1, (t - t0) / 1400), v = target * (1 - (1 - k) ** 3);
+      el.textContent = final.replace(m[0], v.toFixed(dec).replace('.', ',')); if (k < 1) requestAnimationFrame(tick); else el.textContent = final; };
+    requestAnimationFrame(tick);
+  };
+  if (!still && 'IntersectionObserver' in window) {
+    const cio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { count(e.target); cio.unobserve(e.target); } }), { threshold: .6 });
+    nums.forEach(n => cio.observe(n));
+  }
+  const trail = document.getElementById('trail');
+  const drawTrail = () => {
+    const W = trail.clientWidth, H = trail.clientHeight, n = Math.max(6, Math.round(W / 90));
+    let out = '';
+    for (let i = 0; i < n; i++) {
+      const x = 30 + i * (W - 60) / (n - 1), y = i % 2 ? H * .3 : H * .7, d = (i * 4.8 / n).toFixed(2);
+      out += `<g class="fp" style="animation-delay:${d}s" transform="translate(${x.toFixed(1)} ${y.toFixed(1)}) rotate(90)"><ellipse rx="7" ry="11" fill="#111"/><ellipse cy="15" rx="5" ry="6" fill="#111"/></g>`;
+    }
+    trail.setAttribute('viewBox', `0 0 ${W} ${H}`);
+    trail.innerHTML = still ? '' : out;
+  };
+  const tro = new ResizeObserver(drawTrail); tro.observe(trail);
 }
 </script>
 </body>

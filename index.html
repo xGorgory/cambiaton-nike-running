@@ -54,6 +54,7 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
     <a class="brand" href="#inicio"><span class="dot"></span>Nike Running · Cambiatón</a>
     <nav class="links" aria-label="Secciones">
       <a href="#insight">Insight</a>
+      <a href="#posicionamiento">Posicionamiento</a>
       <a href="#como-funciona">Cómo funciona</a>
       <a href="#piezas">Piezas</a>
       <a href="#agencia">La agencia</a>
@@ -171,6 +172,40 @@ h1,h2,h3{font-family:"Barlow Condensed",Impact,"Arial Narrow",sans-serif;font-we
         <div class="fg"><div class="n">266</div><p>carreras programadas en 2026 en más de 70 municipios (Semana, 2026).</p></div>
         <div class="fg"><div class="n">20 %</div><p>de contenido reciclado como mínimo en los tenis Nike con la etiqueta “Materiales sustentables” (Nike, s. f.).</p></div>
       </div>
+    </div>
+  </div>
+</section>
+
+<style>
+.pos{border-top:1px solid var(--line)}
+.pos .wrap{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.4fr);gap:clamp(24px,5vw,64px);align-items:start}
+.pos h2{font-size:clamp(34px,4.6vw,56px);margin-bottom:12px}
+.pos .lead{color:var(--soft);font-size:17px;margin:0 0 18px}
+.formula{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:16px 18px;font-size:15px;color:var(--soft);line-height:1.8}
+.formula i{font-style:normal;color:var(--lime);border:1px solid color-mix(in srgb,var(--lime) 55%,transparent);border-radius:6px;padding:1px 7px;white-space:nowrap}
+.stmt{font-family:"Barlow Condensed",sans-serif;font-weight:700;font-size:clamp(26px,3.3vw,40px);line-height:1.2;margin:0}
+.stmt mark{background:none;color:inherit;box-shadow:inset 0 -.42em 0 color-mix(in srgb,var(--lime) 38%,transparent);padding:0 .08em}
+.stmt mark.b{box-shadow:inset 0 -.42em 0 var(--lime);color:#fff}
+.parts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:26px 0 0;padding:0;list-style:none}
+.parts li{border-top:3px solid var(--lime);padding-top:10px;font-size:14px;color:var(--soft)}
+.parts b{display:block;color:var(--ink);font-size:13px;margin-bottom:4px}
+@media(max-width:860px){.pos .wrap{grid-template-columns:1fr}}
+</style>
+<section class="band pos" id="posicionamiento">
+  <div class="wrap">
+    <div class="rv">
+      <h2>Declaración de posicionamiento</h2>
+      <p class="lead">La frase estratégica que define el lugar que Nike Running quiere y puede ocupar en la mente del corredor.</p>
+      <p class="formula">Para <i>público objetivo</i>, <i>marca</i> es <i>categoría</i> que <i>beneficio diferencial</i> porque <i>razón para creer</i>.</p>
+    </div>
+    <div class="rv">
+      <p class="stmt">Para <mark>los corredores aficionados colombianos que quieren cuidar el planeta</mark>, <mark>Nike Running</mark> es <mark>la marca de tenis para correr</mark> que <mark class="b">convierte cada paso en un aporte al ambiente</mark>, porque <mark>sus tenis con la etiqueta “Materiales sustentables” tienen al menos 20 % de contenido reciclado y, con el Cambiatón, los pares usados se reutilizan o se reciclan</mark>.</p>
+      <ul class="parts">
+        <li><b>Público objetivo</b>Corredores aficionados de 18 a 35 años que valoran el ambiente.</li>
+        <li><b>Marca y categoría</b>Nike Running, tenis para correr.</li>
+        <li><b>Beneficio diferencial</b>Cada kilómetro también cuida el entorno donde se entrena.</li>
+        <li><b>Razón para creer</b>Contenido reciclado comprobable y la activación Cambiatón.</li>
+      </ul>
     </div>
   </div>
 </section>
